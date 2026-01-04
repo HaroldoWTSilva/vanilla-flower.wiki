@@ -1,0 +1,34 @@
+#Diálogos
+
+## Introdução
+
+Espera-se que uma visual novel tenha diálogos textuais.
+
+De fato, seria perfeitamente possível ter uma visual novel somente com diálogos, sem escolhas.
+
+Como parte do planejamento da VN, deve-se formalizar os diálogos em um esquema entidade-relacionamento. O resto do jogo será decidido em torno disso.
+
+## Lógica básica
+
+Uma *fala* é uma unidade de um diálogo. Uma fala tem um texto, e um conjunto de elementos visuais e sonoros.
+O texto aparece aos poucos em uma caixa na parte inferior da tela. A velocidade do texto é o quão rápidas as letras surgem e é variável.
+A cor das letras pode variar ao longo do texto, por exemplo, para enfatizar a importância de um termo ou sinalizar a possibilidade de uma ação do jogador sobre uma palavra.
+Dentre os elementos visuais, podem ser citados:
+
+- O retrato do personagem falante;
+- Outros retratos de personagens;
+- Filtros e efeitos de distoção de imagem;
+- Figuras sobrepostas ao resto (ex. objetos que servem de evidência em danganronpa);
+
+Dentre os elementos sonoros, estão:
+
+- Música de fundo;
+- Som das letras conforme vão aparecendo, que pode variar, por exemplo, de acordo com o falante ou seu humor;
+- Efeitos sonoros;
+
+## Raciocínio pra implementação
+
+Duas falas não acontecem ao mesmo tempo. Uma fala pode ser seguida por outra fala, ou por outros elementos de cena.
+Uma fala pode ser acelerada, avançada para o seu fim (o texto é todo exposto de uma vez) ou pulada.
+
+ 
