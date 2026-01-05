@@ -27,6 +27,10 @@ Dentre os elementos sonoros, estão:
 - Som das letras conforme vão aparecendo, que pode variar, por exemplo, de acordo com o falante ou seu humor;
 - Efeitos sonoros;
 
+Como decisão, visando a simplicidade, os elementos de uma fala não se alteram durante a fala. Assim, por exemplo, o retrato do falante e o som das letras é o mesmo do início ao fim da fala. Há elementos audiovisuais específicos para a transição de uma fala para a seguinte.
+
+O estado audiovisual de uma fala pode ser afetado pelas falas anteriores.
+
 ## Interação do jogador
 
 Uma fala pode ser acelerada, avançada para o seu fim (o texto é todo exposto de uma vez) ou pulada. Quando o texto todo está exposto, o jogador pode encerrar a fala e avançar para o elemento de cena seguinte.
