@@ -36,4 +36,6 @@ O estado audiovisual de uma fala pode ser afetado pelas falas anteriores.
 Uma fala pode ser acelerada, avançada para o seu fim (o texto é todo exposto de uma vez) ou pulada. Quando o texto todo está exposto, o jogador pode encerrar a fala e avançar para o elemento de cena seguinte.
 O estado de uma fala é volátil. Carregar um jogo salvo durante uma fala tem o efeito de retornar ao início da fala.
 
- 
+## Design
+
+Tem muitas boas ideias de aparência das falas no pinterest. Deve haver flexibilidade no fornecimento dos dados exatos dos elementos visuais, para permitir múltiplos e variados testes. Isso significa criar um sistema de armazenamento dessas informações visuais, ou encontrar um já existente. SVG?
